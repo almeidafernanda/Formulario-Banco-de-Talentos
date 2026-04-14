@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8">
+    <title>Banco de Talentos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Banco de Talentos</h1>
+    <form method="post" action="#">
+      <fieldset>
+        <label for="name">Nome completo* <input id="name" name="name" type="text" required placeholder="Seu nome completo" /></label>
+        <label for="email">Email* <input id="email" name="email" type="email" required placeholder="Seu email"/></label>
+        <label for="telefone">Celular com DDD*</label>
+        <input type="tel" id="celular" required placeholder="(xx) xxxxx-xxxx">
+        <label for="cidade">Cidade* <input id="cidade" name="cidade" type="text" required placeholder="Sua cidade"/></label>
+      </fieldset>
+      <fieldset>
+        <legend>Você tem disponibilidade de trabalhar no modelo presencial em Belo Horizonte, Minas Gerais, Brasil?*</legend>
+        <label for="disp"><input id="disp" type="radio" name="disp" class="inline" checked /> Sim</label>
+        <label for="disp"><input id="disp" type="radio" name="disp" class="inline" /> Não</label>
+      </fieldset>
+      <fieldset>
+        <label for="cargo">Selecione o cargo pretendido*
+          <select id="cargo" name="cargo-pret">
+            <option value="">Escolher</option>
+            <option value="1">Analista de TI pleno</option>
+            <option value="2">Gerente de projetos de TI</option>
+            <option value="3">Desenvolvedor Front-end Jr</option>
+            <option value="4">Desenvolvedor Back-end Jr</option>
+            <option value="5">Estágio em Desenvolvimento Web</option>
+          </select>
+        </label>
+        <label for="profile">Adicione seu currículo* <input id="profile" type="file" name="file" /></label>
+      </fieldset>
+      <input type="submit" value="Candidatar-se" class="enviar">
+    </form>
+  </body>
+</html>
